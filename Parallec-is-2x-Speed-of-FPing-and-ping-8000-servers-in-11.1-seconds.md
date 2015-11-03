@@ -1,8 +1,12 @@
 [**Watch Demo**](https://www.youtube.com/watch?v=9m1TFuO1Mys"Parallec Ping vs FPing demo - Click to Watch!"): Parallec is 2x Speed of FPing and ping 8000 servers in 11.1 seconds.
 
-FPing is well regarded as one of the best parallel ping tool available. We installed version 3.12 (published 10/2015) and tuned it with the **fastest possible run mode** (1 second 1000 ping no retries; -i 1; -r 0) on pinging 1500/2000/8000 servers. 
 
-Parallec is twice as fast and gets the same accurate result (53 out of 1500 unreachable) as best-effort tuned FPing on 1500 servers.  (2.2 vs 4.5 seconds)
+<a title="Click to Watch HD version in Youtube" href="https://www.youtube.com/watch?v=9m1TFuO1Mys"><img alt="parallec 8000 ping in 11 seconds" src="http://www.parallec.io/demos/parallec-vs-fping-v1.gif" /></a>
+
+
+Parallec is **2x speed** of best-effort tuned [FPing](http://fping.org) and gets the same accurate result (53 out of 1500 unreachable) on 1500 servers.  (2.2 vs 4.5 seconds)
+
+Fping is a well-noted parallel ping tool. Tuning parameter: minimum interval 1 second 1000 ping; no retries; -i 1; -r 0; v3.12 published 10/2015)
 
 Parallec pings 8000 servers in 11.1 seconds. (Our version of fping does not allow us to obtain reliable results when more than 2000 hosts)
 
