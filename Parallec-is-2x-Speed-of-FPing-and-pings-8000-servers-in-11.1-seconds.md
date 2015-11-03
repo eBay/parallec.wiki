@@ -1,4 +1,4 @@
-[**Watch Demo**](https://www.youtube.com/watch?v=9m1TFuO1Mys"Parallec Ping vs FPing demo - Click to Watch!"): Parallec is 2x Speed of FPing and ping 8000 servers in 11.1 seconds.
+[**Watch Demo**](https://www.youtube.com/watch?v=9m1TFuO1Mys"Parallec Ping vs FPing demo - Click to Watch!"): Parallec is **2x Speed** of [FPing](http://fping.org) and ping 8000 servers within 11.1 seconds.
 
 
 <a title="Click to Watch HD version in Youtube" href="https://www.youtube.com/watch?v=9m1TFuO1Mys"><img alt="parallec 8000 ping in 11 seconds" src="http://www.parallec.io/demos/parallec-vs-fping-v1.gif" /></a>
