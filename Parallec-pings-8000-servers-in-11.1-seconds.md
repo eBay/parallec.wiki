@@ -4,7 +4,7 @@
 
 Parallec is **2x speed** of best-effort tuned [FPing](http://fping.org) and gets the same accurate result (53 out of 1500 unreachable) on 1500 servers.  (2.2 vs 4.5 seconds)
 
-Fping is a well-noted parallel ping tool. Tuning parameter: minimum interval 1 second 1000 ping; no retries; -i 1; -r 0; v3.12 published 10/2015)
+FPing is a well-noted parallel ping tool. Tuning parameter: minimum interval 1 second 1000 ping; no retries; -i 1; -r 0; v3.12 published 10/2015). Both FPing and Parallec use the same 0.5 sec timeout with no retry.
 
 Parallec pings 8000 servers in 11.1 seconds. (Our version of fping does not allow us to obtain reliable results when more than 2000 hosts)
 
